@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waterproof Recirculation | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-blue-800 text-white shadow-md">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <a href="index.html" class="text-2xl font-bold">Waterproof</a>
+      <nav class="hidden md:flex space-x-6" >
+        <a href="index.html" class="hover:text-yellow-400">Home</a>
+        <a href="about.html" class="hover:text-yellow-400">About Us</a>
+        <a href="services.html" class="hover:text-yellow-400">Services</a>
+        <a href="contact.html" class="hover:text-yellow-400">Contact Us</a>
+        <a href="signup.html" class="hover:text-yellow-400">Sign Up</a>
+      </nav>
+      <button class="md:hidden text-red-500" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+        ☰
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+      <a href="index.html" class="block hover:text-yellow-500">Home</a>
+      <a href="about.html" class="block hover:text-yellow-500">About Us</a>
+      <a href="services.html" class="block hover:text-yellow-500">Services</a>
+      <a href="contact.html" class="block hover:text-yellow-500">Contact</a>
+      <a href="signup.html" class="block hover:text-yellow-500">Sign Up</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-900 text-white text-center py-20">
+    <h1 class="text-5xl font-bold">Sustainable Water Solutions</h1>
+    <p class="mt-4 text-lg">Innovating recirculation systems for a better future.</p>
+    <a href="about.html" class="mt-6 inline-block bg-yellow-400 text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-500">Learn More</a>
+  </section>
+
+  <!-- Features -->
+  <section class="container mx-auto py-16 px-6 grid md:grid-cols-3 gap-10 text-center">
+    <div class="bg-white shadow-lg rounded-xl p-6">
+      <h2 class="text-2xl font-bold mb-4">Eco-Friendly</h2>
+      <p>Our system reduces water waste and promotes sustainable usage.</p>
+    </div>
+    <div class="bg-white shadow-lg rounded-xl p-6">
+      <h2 class="text-2xl font-bold mb-4">Cost-Effective</h2>
+      <p>Save money on water bills with advanced recirculation technology.</p>
+    </div>
+    <div class="bg-white shadow-lg rounded-xl p-6">
+      <h2 class="text-2xl font-bold mb-4">Reliable</h2>
+      <p>Engineered for durability and consistent performance.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white text-center py-4">
+    <p>&copy; 2025 Waterproof Recirculation. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
